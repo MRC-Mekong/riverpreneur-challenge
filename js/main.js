@@ -4,7 +4,7 @@
   document.documentElement.classList.add('js');
 
   var OPEN_DATE = new Date('2026-10-26T00:00:00+07:00');
-  var DEADLINE = new Date('2026-12-04T23:59:59+07:00');
+  var DEADLINE = new Date('2026-12-21T23:59:59+07:00');
 
   var header = document.getElementById('siteHeader');
   var progressFill = document.getElementById('progressFill');
